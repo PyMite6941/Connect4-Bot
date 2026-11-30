@@ -3,6 +3,4 @@ __pycache__/
 log.txt
 ideas.md
 debug.md
-clyde/q_table.pkl
-clyde/*.pt
 clyde/training_log.csv
